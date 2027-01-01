@@ -1,0 +1,2 @@
+ad_users,ad_conversions,ad_conversion_rate,psa_users,psa_conversions,psa_conversion_rate,absolute_difference,absolute_difference_percentage_points,relative_lift_pct,z_statistic,p_value,confidence_interval_95_low,confidence_interval_95_high,statistically_significant_at_5pct
+564577,14423,0.025546559636683747,23524,420,0.01785410644448223,0.007692453192201517,0.7692453192201517,43.085064022225836,7.3700781265454145,1.7052807161559727e-13,0.00595090043017032,0.009434005954232714,True

@@ -1,0 +1,8 @@
+check,value
+Original row count,588101
+Original column count,6
+Duplicate rows before cleaning,0
+Duplicate user IDs before cleaning,0
+Rows removed for invalid/missing required data,0
+Duplicate users removed,0
+Final row count,588101

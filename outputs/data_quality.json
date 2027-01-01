@@ -1,0 +1,49 @@
+{
+  "raw_rows": 588101,
+  "raw_columns": [
+    "Unnamed: 0",
+    "user id",
+    "test group",
+    "converted",
+    "total ads",
+    "most ads day",
+    "most ads hour"
+  ],
+  "dropped_index_columns": [
+    "unnamed:_0"
+  ],
+  "missing_values": {
+    "user_id": 0,
+    "test_group": 0,
+    "converted": 0,
+    "total_ads": 0,
+    "most_ads_day": 0,
+    "most_ads_hour": 0
+  },
+  "duplicate_rows": 0,
+  "duplicate_user_ids": 0,
+  "invalid_hours": 0,
+  "invalid_days": 0,
+  "invalid_total_ads": 0,
+  "unexpected_groups": 0,
+  "total_ads_iqr_upper_fence": 61.5,
+  "total_ads_outliers_above_fence": 52057,
+  "total_ads_outlier_share": 0.08851710845586047,
+  "total_ads_p99": 202.0,
+  "total_ads_max": 2065,
+  "outlier_treatment": "Retained (genuine heavy users); handled with log scale and non-parametric tests.",
+  "clean_rows": 588101,
+  "clean_columns": [
+    "user_id",
+    "test_group",
+    "converted",
+    "total_ads",
+    "most_ads_day",
+    "most_ads_hour",
+    "is_weekend",
+    "daypart",
+    "ad_bucket",
+    "log_total_ads",
+    "is_treatment"
+  ]
+}

@@ -1,0 +1,25 @@
+MARKETING A/B TESTING — ANALYSIS SUMMARY
+==================================================
+
+Ad group conversion rate: 2.555%
+PSA group conversion rate: 1.785%
+Absolute difference: 0.7692 percentage points
+Relative lift vs PSA: 43.09%
+Two-proportion z-test p-value: 1.70528e-13
+Statistically significant at 5%: True
+95% confidence interval for difference: 0.5951 to 0.9434 percentage points
+
+Highest observed exposure-bucket conversion rate:
+>100: 16.905%
+
+Highest observed Ad-group day conversion rate:
+Monday: 3.324%
+
+Highest observed Ad-group hour conversion rate:
+Hour 16: 3.089%
+
+INTERPRETATION AND LIMITATIONS
+--------------------------------------------------
+The observed conversion-rate difference is an association unless the experiment's random assignment and implementation are verified.
+Higher ad exposure may be associated with higher conversion, but this analysis alone does not prove that additional ads caused users to convert.
+Before making a campaign decision, validate assignment, sample-ratio balance, tracking, costs, revenue, and the experiment's stopping rules.

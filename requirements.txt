@@ -1,0 +1,20 @@
+# Marketing A/B Testing - Python dependencies
+# Developed and tested with Python 3.12, pandas 3.0, numpy 2.4, scipy 1.17,
+# matplotlib 3.10, openpyxl 3.1, python-docx 1.2, reportlab 4.4, Pillow 12.1.
+# Lower bounds below are the minimum versions that provide the APIs used
+# (pandas>=2.2 for groupby.apply(include_groups=...), matplotlib>=3.9 for boxplot tick_labels).
+
+# --- core analysis ---
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.9
+
+# --- Excel workbook, Word/PDF report ---
+openpyxl>=3.1
+python-docx>=1.1
+reportlab>=4.0
+Pillow>=10.0
+
+# --- optional: open the executed notebook interactively ---
+jupyter>=1.0
